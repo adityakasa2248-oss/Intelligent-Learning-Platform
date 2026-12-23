@@ -1,0 +1,257 @@
+[
+  {
+    "id": "MST-STU-DEMO-0001-math_c2_fractions_decimals",
+    "student_id": "STU-DEMO-0001",
+    "subject_id": "math",
+    "concept_id": "math_c2_fractions_decimals",
+    "mastery_probability": 0.32052,
+    "attempts_count": 3,
+    "correct_count": 1,
+    "incorrect_count": 2,
+    "updated_at": "2026-12-23T03:07:22.672716+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:22.497848+00:00",
+        "question_id": "MATH-002",
+        "is_correct": false,
+        "mastery_before": 0.3,
+        "mastery_after": 0.234973
+      },
+      {
+        "timestamp": "2026-12-23T03:07:22.596122+00:00",
+        "question_id": "MATH-011",
+        "is_correct": true,
+        "mastery_before": 0.234973,
+        "mastery_after": 0.624464
+      },
+      {
+        "timestamp": "2026-12-23T03:07:22.672716+00:00",
+        "question_id": "MATH-015",
+        "is_correct": false,
+        "mastery_before": 0.624464,
+        "mastery_after": 0.32052
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0001-math_c3_lcm_gcd",
+    "student_id": "STU-DEMO-0001",
+    "subject_id": "math",
+    "concept_id": "math_c3_lcm_gcd",
+    "mastery_probability": 0.689579,
+    "attempts_count": 1,
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "updated_at": "2026-12-23T03:07:22.754302+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:22.754302+00:00",
+        "question_id": "MATH-003",
+        "is_correct": true,
+        "mastery_before": 0.3,
+        "mastery_after": 0.689579
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0001-math_c1_place_value_num",
+    "student_id": "STU-DEMO-0001",
+    "subject_id": "math",
+    "concept_id": "math_c1_place_value_num",
+    "mastery_probability": 0.689579,
+    "attempts_count": 1,
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "updated_at": "2026-12-23T03:07:22.811340+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:22.811340+00:00",
+        "question_id": "MATH-001",
+        "is_correct": true,
+        "mastery_before": 0.3,
+        "mastery_after": 0.689579
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0001-cs_c1_io_devices",
+    "student_id": "STU-DEMO-0001",
+    "subject_id": "cs",
+    "concept_id": "cs_c1_io_devices",
+    "mastery_probability": 0.689579,
+    "attempts_count": 1,
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "updated_at": "2026-12-23T03:07:22.909115+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:22.909115+00:00",
+        "question_id": "CS-001",
+        "is_correct": true,
+        "mastery_before": 0.3,
+        "mastery_after": 0.689579
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0001-cs_c2_cpu_memory",
+    "student_id": "STU-DEMO-0001",
+    "subject_id": "cs",
+    "concept_id": "cs_c2_cpu_memory",
+    "mastery_probability": 0.912805,
+    "attempts_count": 2,
+    "correct_count": 2,
+    "incorrect_count": 0,
+    "updated_at": "2026-12-23T03:07:22.989178+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:22.942733+00:00",
+        "question_id": "CS-002",
+        "is_correct": true,
+        "mastery_before": 0.3,
+        "mastery_after": 0.689579
+      },
+      {
+        "timestamp": "2026-12-23T03:07:22.989178+00:00",
+        "question_id": "CS-003",
+        "is_correct": true,
+        "mastery_before": 0.689579,
+        "mastery_after": 0.912805
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0002-math_c2_fractions_decimals",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "math",
+    "concept_id": "math_c2_fractions_decimals",
+    "mastery_probability": 0.689579,
+    "attempts_count": 1,
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "updated_at": "2026-12-23T03:07:23.070091+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:23.070091+00:00",
+        "question_id": "MATH-002",
+        "is_correct": true,
+        "mastery_before": 0.3,
+        "mastery_after": 0.689579
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0002-math_c4_mensuration_avg",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "math",
+    "concept_id": "math_c4_mensuration_avg",
+    "mastery_probability": 0.225378,
+    "attempts_count": 2,
+    "correct_count": 0,
+    "incorrect_count": 2,
+    "updated_at": "2026-12-23T03:07:23.199603+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:23.130149+00:00",
+        "question_id": "MATH-005",
+        "is_correct": false,
+        "mastery_before": 0.3,
+        "mastery_after": 0.234973
+      },
+      {
+        "timestamp": "2026-12-23T03:07:23.199603+00:00",
+        "question_id": "MATH-013",
+        "is_correct": false,
+        "mastery_before": 0.234973,
+        "mastery_after": 0.225378
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0002-math_c3_lcm_gcd",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "math",
+    "concept_id": "math_c3_lcm_gcd",
+    "mastery_probability": 0.689579,
+    "attempts_count": 1,
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "updated_at": "2026-12-23T03:07:23.302666+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:23.302666+00:00",
+        "question_id": "MATH-003",
+        "is_correct": true,
+        "mastery_before": 0.3,
+        "mastery_after": 0.689579
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0002-math_c1_place_value_num",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "math",
+    "concept_id": "math_c1_place_value_num",
+    "mastery_probability": 0.689579,
+    "attempts_count": 1,
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "updated_at": "2026-12-23T03:07:23.365377+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:23.365377+00:00",
+        "question_id": "MATH-001",
+        "is_correct": true,
+        "mastery_before": 0.3,
+        "mastery_after": 0.689579
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0002-sci_c1_matter_machines",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "sci",
+    "concept_id": "sci_c1_matter_machines",
+    "mastery_probability": 0.689579,
+    "attempts_count": 1,
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "updated_at": "2026-12-23T03:07:23.484866+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:23.484866+00:00",
+        "question_id": "SCI-001",
+        "is_correct": true,
+        "mastery_before": 0.3,
+        "mastery_after": 0.689579
+      }
+    ]
+  },
+  {
+    "id": "MST-STU-DEMO-0002-sci_c2_life_body",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "sci",
+    "concept_id": "sci_c2_life_body",
+    "mastery_probability": 0.624464,
+    "attempts_count": 2,
+    "correct_count": 1,
+    "incorrect_count": 1,
+    "updated_at": "2026-12-23T03:07:23.656842+00:00",
+    "history": [
+      {
+        "timestamp": "2026-12-23T03:07:23.566998+00:00",
+        "question_id": "SCI-007",
+        "is_correct": false,
+        "mastery_before": 0.3,
+        "mastery_after": 0.234973
+      },
+      {
+        "timestamp": "2026-12-23T03:07:23.656842+00:00",
+        "question_id": "SCI-005",
+        "is_correct": true,
+        "mastery_before": 0.234973,
+        "mastery_after": 0.624464
+      }
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "MISC-STU-DEMO-0001-0001",
+    "student_id": "STU-DEMO-0001",
+    "subject_id": "math",
+    "concept_id": "math_c2_fractions_decimals",
+    "tag": "add_numerators_denominators",
+    "description": "Adds numerators and denominators directly (3+5)/(4+8) instead of finding a common denominator.",
+    "occurrence_count": 1,
+    "status": "emerging_signal",
+    "confidence_label": "Single occurrence — insufficient evidence",
+    "first_seen_at": "2026-12-23T03:07:22.529525+00:00",
+    "last_seen_at": "2026-12-23T03:07:22.529525+00:00",
+    "evidence": [
+      {
+        "attempt_id": "ATT-STU-DEMO-0001-00001",
+        "question_id": "MATH-002",
+        "selected_option": "A",
+        "timestamp": "2026-12-23T03:07:22.529525+00:00"
+      }
+    ]
+  },
+  {
+    "id": "MISC-STU-DEMO-0001-0002",
+    "student_id": "STU-DEMO-0001",
+    "subject_id": "math",
+    "concept_id": "math_c2_fractions_decimals",
+    "tag": "multiply_without_reciprocal",
+    "description": "Multiplies 5/6 × 5/12 without taking the reciprocal of the divisor.",
+    "occurrence_count": 1,
+    "status": "emerging_signal",
+    "confidence_label": "Single occurrence — insufficient evidence",
+    "first_seen_at": "2026-12-23T03:07:22.706059+00:00",
+    "last_seen_at": "2026-12-23T03:07:22.706059+00:00",
+    "evidence": [
+      {
+        "attempt_id": "ATT-STU-DEMO-0001-00003",
+        "question_id": "MATH-015",
+        "selected_option": "C",
+        "timestamp": "2026-12-23T03:07:22.706059+00:00"
+      }
+    ]
+  },
+  {
+    "id": "MISC-STU-DEMO-0002-0003",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "math",
+    "concept_id": "math_c4_mensuration_avg",
+    "tag": "area_instead_of_perimeter",
+    "description": "Computes area (14 × 9 = 126) instead of perimeter.",
+    "occurrence_count": 1,
+    "status": "emerging_signal",
+    "confidence_label": "Single occurrence — insufficient evidence",
+    "first_seen_at": "2026-12-23T03:07:23.159067+00:00",
+    "last_seen_at": "2026-12-23T03:07:23.159067+00:00",
+    "evidence": [
+      {
+        "attempt_id": "ATT-STU-DEMO-0002-00010",
+        "question_id": "MATH-005",
+        "selected_option": "C",
+        "timestamp": "2026-12-23T03:07:23.159067+00:00"
+      }
+    ]
+  },
+  {
+    "id": "MISC-STU-DEMO-0002-0004",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "math",
+    "concept_id": "math_c4_mensuration_avg",
+    "tag": "perimeter_instead_of_area",
+    "description": "Computes perimeter (4 × 11 = 44) instead of area (11²).",
+    "occurrence_count": 1,
+    "status": "emerging_signal",
+    "confidence_label": "Single occurrence — insufficient evidence",
+    "first_seen_at": "2026-12-23T03:07:23.231654+00:00",
+    "last_seen_at": "2026-12-23T03:07:23.231654+00:00",
+    "evidence": [
+      {
+        "attempt_id": "ATT-STU-DEMO-0002-00011",
+        "question_id": "MATH-013",
+        "selected_option": "A",
+        "timestamp": "2026-12-23T03:07:23.231654+00:00"
+      }
+    ]
+  },
+  {
+    "id": "MISC-STU-DEMO-0002-0005",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "sci",
+    "concept_id": "sci_c2_life_body",
+    "tag": "photosynthesis_gas_reversal",
+    "description": "Confuses oxygen (released by photosynthesis) with carbon dioxide (taken in).",
+    "occurrence_count": 1,
+    "status": "emerging_signal",
+    "confidence_label": "Single occurrence — insufficient evidence",
+    "first_seen_at": "2026-12-23T03:07:23.596021+00:00",
+    "last_seen_at": "2026-12-23T03:07:23.596021+00:00",
+    "evidence": [
+      {
+        "attempt_id": "ATT-STU-DEMO-0002-00015",
+        "question_id": "SCI-007",
+        "selected_option": "A",
+        "timestamp": "2026-12-23T03:07:23.596021+00:00"
+      }
+    ]
+  }
+]

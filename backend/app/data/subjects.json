@@ -1,0 +1,729 @@
+[
+  {
+    "id": "cs",
+    "name": "Computer Science",
+    "code": "CS",
+    "description": "Cumulative computing assessment from hardware & digital literacy to algorithms, data structures, databases, and security (Grades 5-10).",
+    "color": "#2563eb",
+    "icon": "cpu",
+    "topics": [
+      {
+        "id": "cs_t1",
+        "subject_id": "cs",
+        "name": "Grade 5: Hardware, Files & Digital Literacy",
+        "grade_level": "Grade 5",
+        "description": "Hardware basics, input/output, storage units, file types, keyboard shortcuts, and safety.",
+        "concepts": [
+          {
+            "id": "cs_c1_io_devices",
+            "name": "Input & Output Devices",
+            "description": "Distinguishing input, output, and document digitization hardware."
+          },
+          {
+            "id": "cs_c2_cpu_memory",
+            "name": "CPU, Memory & Storage Units",
+            "description": "Core processing unit, bit/byte hierarchy, and volatile vs non-volatile memory."
+          },
+          {
+            "id": "cs_c3_files_os",
+            "name": "Files, Folders & Basic Software",
+            "description": "File extensions, folder organization, shortcuts, editing actions, and system software."
+          },
+          {
+            "id": "cs_c4_web_safety",
+            "name": "Web Basics & Digital Safety",
+            "description": "URLs and safe online practices."
+          }
+        ]
+      },
+      {
+        "id": "cs_t2",
+        "subject_id": "cs",
+        "name": "Grade 6: Operating Systems, Flowcharts & Spreadsheets",
+        "grade_level": "Grade 6",
+        "description": "Operating systems, flowcharts, binary basics, spreadsheets, and web browsers.",
+        "concepts": [
+          {
+            "id": "cs_c5_flowcharts_alg",
+            "name": "Flowcharts & Algorithms",
+            "description": "Flowchart symbols and step-by-step algorithmic instructions."
+          },
+          {
+            "id": "cs_c6_binary_basics",
+            "name": "Binary Number Basics",
+            "description": "Base-2 representation and binary-to-decimal conversion."
+          },
+          {
+            "id": "cs_c7_spreadsheets",
+            "name": "Spreadsheets & Formulas",
+            "description": "Cells, formula syntax, functions, sorting, and formatting."
+          },
+          {
+            "id": "cs_c8_os_browsers",
+            "name": "OS, Browsers & Networking Basics",
+            "description": "Open-source OS, GUI, bookmarks, cookies, compressed files, routers, and phishing."
+          }
+        ]
+      },
+      {
+        "id": "cs_t3",
+        "subject_id": "cs",
+        "name": "Grade 7: Number Systems, Control Flow & Ethics",
+        "grade_level": "Grade 7",
+        "description": "Number systems, algorithms, loops & conditions, email, and digital ethics.",
+        "concepts": [
+          {
+            "id": "cs_c9_num_systems",
+            "name": "Octal, Hex & Binary Arithmetic",
+            "description": "Bases 8 and 16, decimal-to-binary conversion, and binary addition."
+          },
+          {
+            "id": "cs_c10_prog_control",
+            "name": "Variables, Loops & Conditionals",
+            "description": "Variables, equality operators, logic, loops, conditionals, syntax errors, and pseudocode."
+          },
+          {
+            "id": "cs_c11_ethics_security",
+            "name": "Digital Ethics, Email & Security",
+            "description": "Email headers, copyright, 2FA, non-volatile storage, and plagiarism prevention."
+          }
+        ]
+      },
+      {
+        "id": "cs_t4",
+        "subject_id": "cs",
+        "name": "Grade 8: Memory, Logic Gates, Web & Networks",
+        "grade_level": "Grade 8",
+        "description": "Memory hierarchy, logic gates, networking basics, HTML/CSS fundamentals, and malware defense.",
+        "concepts": [
+          {
+            "id": "cs_c12_mem_logic",
+            "name": "Memory Hierarchy & Logic Gates",
+            "description": "CPU registers/cache, NOT/NAND/XOR gates, and hexadecimal conversion."
+          },
+          {
+            "id": "cs_c13_web_html_css",
+            "name": "HTML & CSS Fundamentals",
+            "description": "Hyperlinks, headings, and CSS text styling."
+          },
+          {
+            "id": "cs_c14_networks_sec",
+            "name": "Networking, Protocols & Malware Defense",
+            "description": "LAN, switches, compilers, worms, DNS, firewalls, Trojans, fiber optics, latency, and HTTPS."
+          }
+        ]
+      },
+      {
+        "id": "cs_t5",
+        "subject_id": "cs",
+        "name": "Grade 9: Architecture, Boolean Algebra & Programming",
+        "grade_level": "Grade 9",
+        "description": "Computer architecture, Boolean algebra, programming constructs, arrays, and IP & protocols.",
+        "concepts": [
+          {
+            "id": "cs_c15_arch_boolean",
+            "name": "CPU Architecture & Boolean Algebra",
+            "description": "Fetch-decode-execute, Program Counter, De Morgan's Law, Boolean identities, and two's complement."
+          },
+          {
+            "id": "cs_c16_prog_arrays",
+            "name": "Arrays, Sorting, Searching & Types",
+            "description": "0-indexed arrays, recursion, bubble sort, binary search, short-circuiting, booleans, warnings, and Git."
+          },
+          {
+            "id": "cs_c17_ip_protocols",
+            "name": "TCP/IP, OSI & Network Security",
+            "description": "TCP reliability, IPv4 bit-width, OSI Network layer, buffer overflow, and subnetting."
+          }
+        ]
+      },
+      {
+        "id": "cs_t6",
+        "subject_id": "cs",
+        "name": "Grade 10: Algorithms, Data Structures, DB & Security",
+        "grade_level": "Grade 10",
+        "description": "Complexity & recursion, data structures, SQL & relational DB, cryptography, and OS concepts.",
+        "concepts": [
+          {
+            "id": "cs_c18_ds_complexity",
+            "name": "Complexity, Recursion & Data Structures",
+            "description": "Big-O complexity, stacks, queues, hash tables, BSTs, tree traversals, and dynamic programming."
+          },
+          {
+            "id": "cs_c19_sql_db",
+            "name": "SQL & Relational Databases",
+            "description": "HAVING clause, primary/foreign keys, ACID properties, and SQL injection defense."
+          },
+          {
+            "id": "cs_c20_crypto_os",
+            "name": "Cryptography & OS Concepts",
+            "description": "Deadlock Coffman conditions, asymmetric cryptography, paging, hashing, and context switching."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eng",
+    "name": "English",
+    "code": "ENG",
+    "description": "Cumulative language and literature assessment from foundational grammar & vocabulary to syntax, rhetoric, and literary analysis (Grades 5-10).",
+    "color": "#dc2626",
+    "icon": "book-open",
+    "topics": [
+      {
+        "id": "eng_t1",
+        "subject_id": "eng",
+        "name": "Grade 5: Foundations of Grammar & Vocabulary",
+        "grade_level": "Grade 5",
+        "description": "Parts of speech, plurals, tenses, synonyms/antonyms, punctuation, and homophones.",
+        "concepts": [
+          {
+            "id": "eng_c1_pos",
+            "name": "Parts of Speech & Nouns",
+            "description": "Identifying nouns, adjectives, adverbs, and collective nouns."
+          },
+          {
+            "id": "eng_c2_morphology",
+            "name": "Plurals, Tenses & Affixes",
+            "description": "Irregular plurals, past tense verbs, comparatives, contractions, possessives, and prefixes."
+          },
+          {
+            "id": "eng_c3_vocab_mechanics",
+            "name": "Vocabulary, Spelling & Punctuation",
+            "description": "Synonyms, antonyms, homophones, analogies, articles, sentence types, and question marks."
+          }
+        ]
+      },
+      {
+        "id": "eng_t2",
+        "subject_id": "eng",
+        "name": "Grade 6: Sentence Structure, Affixes & Usage",
+        "grade_level": "Grade 6",
+        "description": "Subjects & predicates, prepositions, prefixes/suffixes, idioms, and sentence types.",
+        "concepts": [
+          {
+            "id": "eng_c4_sentence_parts",
+            "name": "Subjects, Objects & Sentence Types",
+            "description": "Complete subjects, direct objects, compound sentences, and run-on errors."
+          },
+          {
+            "id": "eng_c5_usage_pronouns",
+            "name": "Prepositions, Pronouns & Punctuation",
+            "description": "Prepositional usage, objective pronouns, comparatives, interjections, and colons."
+          },
+          {
+            "id": "eng_c6_affixes_figurative",
+            "name": "Affixes, Roots, Idioms & Metaphors",
+            "description": "Suffixes, Greek/Latin roots, idioms, metaphors, proper adjectives, and spelling."
+          }
+        ]
+      },
+      {
+        "id": "eng_t3",
+        "subject_id": "eng",
+        "name": "Grade 7: Agreement, Voice & Context",
+        "grade_level": "Grade 7",
+        "description": "Subject-verb agreement, conjunctions, active/passive voice, pronouns, and context clues.",
+        "concepts": [
+          {
+            "id": "eng_c7_agreement_voice",
+            "name": "Agreement, Voice & Modifiers",
+            "description": "Subject-verb agreement, pronoun agreement, passive voice, linking verbs, and dangling modifiers."
+          },
+          {
+            "id": "eng_c8_clauses_mechanics",
+            "name": "Conjunctions, Tenses & Semicolons",
+            "description": "Subordinating and correlative conjunctions, future perfect tense, modals, and semicolons."
+          },
+          {
+            "id": "eng_c9_context_devices",
+            "name": "Context Clues, Word Choice & Alliteration",
+            "description": "Vocabulary in context, antonyms, synonyms, alliteration, and chronological order."
+          }
+        ]
+      },
+      {
+        "id": "eng_t4",
+        "subject_id": "eng",
+        "name": "Grade 8: Clauses, Reported Speech & Rhetoric",
+        "grade_level": "Grade 8",
+        "description": "Direct/indirect speech, clauses, modifiers, figures of speech, and vocabulary precision.",
+        "concepts": [
+          {
+            "id": "eng_c10_clauses_speech",
+            "name": "Clauses, Reported Speech & Parallelism",
+            "description": "Indirect speech, subordinate/nonrestrictive clauses, who/whom, tense consistency, and parallelism."
+          },
+          {
+            "id": "eng_c11_figures_rhetoric",
+            "name": "Figures of Speech & Vocabulary Precision",
+            "description": "Hyperbole, personification, oxymoron, precise diction, and conjunctive adverbs."
+          }
+        ]
+      },
+      {
+        "id": "eng_t5",
+        "subject_id": "eng",
+        "name": "Grade 9: Verbals, Conditionals & Literary Craft",
+        "grade_level": "Grade 9",
+        "description": "Verbals, parallelism, conditionals, tone & inference, poetic devices, and punctuation.",
+        "concepts": [
+          {
+            "id": "eng_c12_verbals_syntax",
+            "name": "Verbals, Conditionals & Syntax",
+            "description": "Gerunds, participle phrases, third conditional, misplaced modifiers, dashes, and balanced sentences."
+          },
+          {
+            "id": "eng_c13_literary_craft",
+            "name": "Tone, Poetic Devices & Advanced Diction",
+            "description": "Assonance, metonymy, sardonic tone, soliloquy, and advanced vocabulary."
+          }
+        ]
+      },
+      {
+        "id": "eng_t6",
+        "subject_id": "eng",
+        "name": "Grade 10: Rhetoric, Subjunctive & Critical Analysis",
+        "grade_level": "Grade 10",
+        "description": "Rhetoric, subjunctive mood, syntactic errors, nuanced diction, and literary criticism.",
+        "concepts": [
+          {
+            "id": "eng_c14_subjunctive_syntax",
+            "name": "Subjunctive Mood & Syntactic Precision",
+            "description": "Mandative and counterfactual subjunctive, countable/uncountable determiners, and nuanced diction."
+          },
+          {
+            "id": "eng_c15_rhetoric_criticism",
+            "name": "Rhetorical Devices & Literary Criticism",
+            "description": "Litotes, logos, chiasmus, zeugma, foil, unreliable narrator, and frame narrative."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "math",
+    "name": "Mathematics",
+    "code": "MATH",
+    "description": "Cumulative mathematics assessment from arithmetic & measurement to algebra, geometry, trigonometry, and probability (Grades 5-10).",
+    "color": "#059669",
+    "icon": "calculator",
+    "topics": [
+      {
+        "id": "math_t1",
+        "subject_id": "math",
+        "name": "Grade 5: Foundations of Arithmetic & Measurement",
+        "grade_level": "Grade 5",
+        "description": "Place value, fractions, decimals, LCM/GCD, perimeter & area, and averages.",
+        "concepts": [
+          {
+            "id": "math_c1_place_value_num",
+            "name": "Place Value, Primes & Rounding",
+            "description": "Digit place value, prime numbers, rounding, and basic multiplication."
+          },
+          {
+            "id": "math_c2_fractions_decimals",
+            "name": "Fractions & Decimals Operations",
+            "description": "Adding, multiplying, dividing fractions, decimal-fraction conversion, and decimal arithmetic."
+          },
+          {
+            "id": "math_c3_lcm_gcd",
+            "name": "LCM & GCD (HCF)",
+            "description": "Least common multiple and greatest common divisor."
+          },
+          {
+            "id": "math_c4_mensuration_avg",
+            "name": "Perimeter, Area, Time & Averages",
+            "description": "Rectangle perimeter, square area, cube faces, time conversion, and arithmetic mean."
+          }
+        ]
+      },
+      {
+        "id": "math_t2",
+        "subject_id": "math",
+        "name": "Grade 6: Integers, Ratios & Elementary Algebra",
+        "grade_level": "Grade 6",
+        "description": "Integers, ratios & proportions, basic algebra, angles, volume, and statistics.",
+        "concepts": [
+          {
+            "id": "math_c5_integers_ops",
+            "name": "Integers & Number Properties",
+            "description": "Signed integer addition/subtraction, additive inverse, comparison, and prime factors."
+          },
+          {
+            "id": "math_c6_ratios_percent",
+            "name": "Ratios, Proportions & Percentages",
+            "description": "Simplifying ratios, unit rates, and fraction-to-percent conversion."
+          },
+          {
+            "id": "math_c7_elem_algebra",
+            "name": "Elementary Algebra & Equations",
+            "description": "Solving one-step/two-step equations, evaluating expressions, and combining like terms."
+          },
+          {
+            "id": "math_c8_geom_stats",
+            "name": "Angles, Area, Volume & Statistics",
+            "description": "Supplementary/complementary angles, triangle area, prism volume, mode, and median."
+          }
+        ]
+      },
+      {
+        "id": "math_t3",
+        "subject_id": "math",
+        "name": "Grade 7: Rational Numbers, Exponents & Proportions",
+        "grade_level": "Grade 7",
+        "description": "Rational numbers, exponents, linear equations, percentages, triangles, and circles.",
+        "concepts": [
+          {
+            "id": "math_c9_exponents_rat",
+            "name": "Rational Numbers & Exponents",
+            "description": "Exponent laws, negative/zero exponents, and rational number addition."
+          },
+          {
+            "id": "math_c10_percent_interest",
+            "name": "Percentages, Interest & Rates",
+            "description": "Percent of a quantity, discounts, percent increase, simple interest, and speed."
+          },
+          {
+            "id": "math_c11_linear_ineq",
+            "name": "Linear Equations & Inequalities",
+            "description": "Solving linear equations with parentheses and translating inequalities."
+          },
+          {
+            "id": "math_c12_triangles_circles",
+            "name": "Triangles & Circles",
+            "description": "Triangle angle sum, exterior angle theorem, Pythagorean theorem, circle circumference & area."
+          }
+        ]
+      },
+      {
+        "id": "math_t4",
+        "subject_id": "math",
+        "name": "Grade 8: Algebraic Identities, Roots & Mensuration",
+        "grade_level": "Grade 8",
+        "description": "Squares & roots, algebraic identities, factorization, mensuration, and data handling.",
+        "concepts": [
+          {
+            "id": "math_c13_roots_sci",
+            "name": "Roots, Exponents & Scientific Notation",
+            "description": "Cube roots, decimal square roots, power of a product, and scientific notation."
+          },
+          {
+            "id": "math_c14_alg_identities",
+            "name": "Algebraic Identities & Factorization",
+            "description": "Binomial expansion, difference of squares, quadratic trinomials, and rational simplification."
+          },
+          {
+            "id": "math_c15_var_eq",
+            "name": "Linear Equations & Inverse Variation",
+            "description": "Cross-multiplication equations, inverse variation, and discount pricing."
+          },
+          {
+            "id": "math_c16_mensuration_poly",
+            "name": "Mensuration & Polygons",
+            "description": "Cylinder volume, trapezium area, cube TSA, polygon angles/diagonals, Euler's formula, Pythagorean triplets."
+          }
+        ]
+      },
+      {
+        "id": "math_t5",
+        "subject_id": "math",
+        "name": "Grade 9: Polynomials, Coordinate Geometry & Proofs",
+        "grade_level": "Grade 9",
+        "description": "Number systems, polynomials, coordinate geometry, lines & triangles, and Heron's formula.",
+        "concepts": [
+          {
+            "id": "math_c17_num_poly",
+            "name": "Real Numbers & Polynomials",
+            "description": "Rationalization, fractional exponents, polynomial degree, zeros, Remainder Theorem, and cubic identities."
+          },
+          {
+            "id": "math_c18_coord_linear",
+            "name": "Coordinate Geometry & Linear Equations",
+            "description": "Quadrants, axes, distance from origin, and two-variable linear equations."
+          },
+          {
+            "id": "math_c19_geom_heron",
+            "name": "Lines, Circles, Heron's Formula & Sphere",
+            "description": "Parallel lines, parallelograms, cyclic quadrilaterals, semi-perimeter, and sphere volume."
+          }
+        ]
+      },
+      {
+        "id": "math_t6",
+        "subject_id": "math",
+        "name": "Grade 10: Quadratics, Trigonometry & Applied Math",
+        "grade_level": "Grade 10",
+        "description": "Quadratics, AP, trigonometry, circles, surface area & volume, and probability.",
+        "concepts": [
+          {
+            "id": "math_c20_quadratics_ap",
+            "name": "Quadratics, Linear Systems & AP",
+            "description": "Discriminant, root sums, arithmetic progressions, natural number sums, and coincident lines."
+          },
+          {
+            "id": "math_c21_trig_coord",
+            "name": "Trigonometry & Coordinate Geometry",
+            "description": "Trig values, Pythagorean identities, distance formula, and midpoint formula."
+          },
+          {
+            "id": "math_c22_circles_prob",
+            "name": "Circles, Similarity, Volume & Probability",
+            "description": "Tangents, sectors, similar triangle areas, cone CSA, and basic probability."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sci",
+    "name": "Science",
+    "code": "SCI",
+    "description": "Cumulative STEM assessment spanning life science, physical science, chemistry, earth/space science, and applied concepts (Grades 5-10).",
+    "color": "#7c3aed",
+    "icon": "flask-conical",
+    "topics": [
+      {
+        "id": "sci_t1",
+        "subject_id": "sci",
+        "name": "Grade 5: Foundational Life, Earth & Physical Science",
+        "grade_level": "Grade 5",
+        "description": "States of matter, habitats, solar system, simple machines, and human body systems.",
+        "concepts": [
+          {
+            "id": "sci_c1_matter_machines",
+            "name": "States of Matter, Heat & Simple Machines",
+            "description": "States of matter, phase changes, heat conductors, chemical changes, levers, gravity, and renewable energy."
+          },
+          {
+            "id": "sci_c2_life_body",
+            "name": "Plants, Animals & Human Body",
+            "description": "Plant roots, photosynthesis, heart, vitamin D, nutrition types, life cycles, and human skeleton."
+          },
+          {
+            "id": "sci_c3_earth_space",
+            "name": "Earth, Soil, Weather & Solar System",
+            "description": "Mercury, Earth's rotation, humus-rich topsoil, and cumulonimbus clouds."
+          }
+        ]
+      },
+      {
+        "id": "sci_t2",
+        "subject_id": "sci",
+        "name": "Grade 6: Matter, Energy & Living Systems",
+        "grade_level": "Grade 6",
+        "description": "Mixtures & separation, electricity, magnets, food chains, motion & measurement.",
+        "concepts": [
+          {
+            "id": "sci_c4_mixtures_phys",
+            "name": "Mixtures, Electricity, Magnetism & Motion",
+            "description": "Filtration, switches, magnetic poles, SI length, shadows, boiling point, and periodic motion."
+          },
+          {
+            "id": "sci_c5_living_env",
+            "name": "Food Chains, Anatomy & Environment",
+            "description": "Decomposers, ball-and-socket joints, phloem, iodine deficiency, plant fibers, kidneys, atmosphere, and deserts."
+          }
+        ]
+      },
+      {
+        "id": "sci_t3",
+        "subject_id": "sci",
+        "name": "Grade 7: Heat, Chemistry & Physiology",
+        "grade_level": "Grade 7",
+        "description": "Heat transfer, acids/bases, respiration, weather & climate, and light & reflection.",
+        "concepts": [
+          {
+            "id": "sci_c6_heat_light_motion",
+            "name": "Heat Transfer, Speed & Optics",
+            "description": "Convection, sea breeze, average speed, distance-time graphs, convex mirrors, and dispersion."
+          },
+          {
+            "id": "sci_c7_chem_env",
+            "name": "Acids, Bases, Chemical Change & Earth",
+            "description": "Litmus test, neutralization, vinegar-baking soda reaction, physical vs chemical change, soil water retention, and ozone."
+          },
+          {
+            "id": "sci_c8_physiology",
+            "name": "Respiration, Circulation & Plants",
+            "description": "ATP in mitochondria, RBCs, vein valves, alveoli, normal body temperature, and potato tubers."
+          }
+        ]
+      },
+      {
+        "id": "sci_t4",
+        "subject_id": "sci",
+        "name": "Grade 8: Mechanics, Cells & Chemical Change",
+        "grade_level": "Grade 8",
+        "description": "Force & pressure, microorganisms, combustion, sound, cell structure, and conservation.",
+        "concepts": [
+          {
+            "id": "sci_c9_force_sound",
+            "name": "Force, Pressure, Friction & Sound",
+            "description": "Pressure formula, friction direction, sound speed in solids, pitch/frequency, audible range, and seismographs."
+          },
+          {
+            "id": "sci_c10_chem_combustion",
+            "name": "Reactivity, Combustion & Polymers",
+            "description": "Candle flame zones, sodium in kerosene, electroplating, calorific value, oxygen in combustion, conservation of mass, and Teflon."
+          },
+          {
+            "id": "sci_c11_cells_bio",
+            "name": "Microorganisms, Cells & Conservation",
+            "description": "Malaria protozoan, chloroplasts, insulin, eye pupil/iris, and Red Data Book."
+          }
+        ]
+      },
+      {
+        "id": "sci_t5",
+        "subject_id": "sci",
+        "name": "Grade 9: Atomic Structure, Dynamics & Tissues",
+        "grade_level": "Grade 9",
+        "description": "Atoms & molecules, Newton's laws, gravitation, tissues, work & energy, and waves.",
+        "concepts": [
+          {
+            "id": "sci_c12_atoms_matter",
+            "name": "Atoms, Moles & States of Matter",
+            "description": "Isotopes, plasma, Tyndall effect, mole calculation, and Rutherford's nucleus discovery."
+          },
+          {
+            "id": "sci_c13_dynamics_waves",
+            "name": "Newton's Laws, Energy & Waves",
+            "description": "F=ma, g=9.8 m/s², kinetic energy, inertia, wave speed, Archimedes' principle, zero work, sound waves, and G units."
+          },
+          {
+            "id": "sci_c14_cells_tissues",
+            "name": "Cell Organelles & Tissues",
+            "description": "Xylem, lysosomes, ligaments, and squamous epithelium."
+          }
+        ]
+      },
+      {
+        "id": "sci_t6",
+        "subject_id": "sci",
+        "name": "Grade 10: Reactions, Electromagnetism & Genetics",
+        "grade_level": "Grade 10",
+        "description": "Chemical reactions, periodic trends, circuits, optics, heredity, and ecology.",
+        "concepts": [
+          {
+            "id": "sci_c15_chem_reactions",
+            "name": "Reactions, pH & Periodic Trends",
+            "description": "Neutral pH, valence electrons, -COOH carboxylic acid, oxidation, methane, and roasting sulfide ores."
+          },
+          {
+            "id": "sci_c16_elec_optics",
+            "name": "Circuits, Electromagnetism & Optics",
+            "description": "Ohm's law, lens formula, parallel resistance, generators, refractive index, household fuse, and myopia."
+          },
+          {
+            "id": "sci_c17_genetics_eco",
+            "name": "Genetics, Physiology & Ecology",
+            "description": "Glycolysis, Mendel's F2 ratio, synapses, trophic biomass, and semi-conservative DNA replication."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sst",
+    "name": "Social Studies",
+    "code": "SST",
+    "description": "Broad India-focused school-level assessment covering History, Geography, Civics/Political Science, Economics, and Environment (Grades 5-10).",
+    "color": "#d97706",
+    "icon": "globe",
+    "topics": [
+      {
+        "id": "sst_t1",
+        "subject_id": "sst",
+        "name": "Grade 5-6: Foundations of Geography, History & Civics",
+        "grade_level": "Grade 5-6",
+        "description": "Continents, oceans, maps, Earth layers, Indian geography, early history sources, and local governance.",
+        "concepts": [
+          {
+            "id": "sst_c1_maps_earth",
+            "name": "Maps, Continents & Earth Systems",
+            "description": "Continents, oceans, equator, atlas, map scales/symbols, Earth's crust, monsoon, and soils."
+          },
+          {
+            "id": "sst_c2_early_history_civics",
+            "name": "Sources of History & Local Governance",
+            "description": "Historical sources, first PM, Gram Panchayat, Parliament, and public services."
+          },
+          {
+            "id": "sst_c3_basic_econ_env",
+            "name": "Resources & Basic Occupations",
+            "description": "Natural/renewable resources, primary occupations, consumers, and settlements."
+          }
+        ]
+      },
+      {
+        "id": "sst_t2",
+        "subject_id": "sst",
+        "name": "Grade 7-8: Medieval/Modern History, Constitution & Climate",
+        "grade_level": "Grade 7-8",
+        "description": "Mughal & colonial history, Indian Constitution, judiciary, sea breezes, biomes, and inflation.",
+        "concepts": [
+          {
+            "id": "sst_c4_ind_history_78",
+            "name": "Medieval & Colonial Indian History",
+            "description": "Mughal Empire, Permanent Settlement, 1857 uprising, Dandi March, and river valley cities."
+          },
+          {
+            "id": "sst_c5_const_gov_78",
+            "name": "Constitution, Judiciary & Democracy",
+            "description": "Indian Constitution, secularism, state head, Supreme Court, voting age, and checks & balances."
+          },
+          {
+            "id": "sst_c6_geo_econ_78",
+            "name": "Climate, Watersheds & Basic Economics",
+            "description": "Tropic of Cancer, sea/land breezes, watersheds, evergreen forests, deforestation, budgets, and inflation."
+          }
+        ]
+      },
+      {
+        "id": "sst_t3",
+        "subject_id": "sst",
+        "name": "Grade 9-10: Modern World, Federalism & Economics",
+        "grade_level": "Grade 9-10",
+        "description": "World & freedom struggle history, federalism, fundamental rights, GDP, trade, and agriculture.",
+        "concepts": [
+          {
+            "id": "sst_c7_modern_history",
+            "name": "Modern World & Freedom Struggle",
+            "description": "French Revolution, WWI, UN, Satyagraha, Non-Cooperation, Discovery of India, and colonial crops."
+          },
+          {
+            "id": "sst_c8_polity_rights",
+            "name": "Federalism, Elections & Rights",
+            "description": "Federalism, Election Commission, Fundamental Rights, power sharing, and independent institutions."
+          },
+          {
+            "id": "sst_c9_econ_agri",
+            "name": "GDP, Trade, Sectors & Agriculture",
+            "description": "GDP, economic sectors, Green Revolution, alluvial soil, crop rotation, trade deficit, and inequality."
+          }
+        ]
+      },
+      {
+        "id": "sst_t4",
+        "subject_id": "sst",
+        "name": "Applied & Higher-Order Social Analysis",
+        "grade_level": "Mixed (5-10)",
+        "description": "Real-world application and higher-order evaluation across sustainability, governance, and economics.",
+        "concepts": [
+          {
+            "id": "sst_c10_applied_civic_env",
+            "name": "Sustainability, Governance & Civic Action",
+            "description": "Groundwater sustainability, disaster response, local participation, transparency, and responsible citizenship."
+          },
+          {
+            "id": "sst_c11_higher_order_econ_dev",
+            "name": "Urbanisation, Development & Fiscal Policy",
+            "description": "Urbanisation evidence, sustainable development, demographics, quality of life, public transport, and fiscal deficit."
+          }
+        ]
+      }
+    ]
+  }
+]

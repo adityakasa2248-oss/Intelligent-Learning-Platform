@@ -1,0 +1,46 @@
+[
+  {
+    "id": "STU-DEMO-0001",
+    "full_name": "Aarav Patel",
+    "email": "aarav@ps4.edu",
+    "password_hash": "$2b$12$8bSYrd7og9jqAeh.bfzx8.590pHKiZl69WeEFAJycEI9figIlc53u",
+    "grade_level": "Grade 7",
+    "assigned_teacher_id": "TCH-0001",
+    "created_at": "2026-12-23T03:07:20.477925+00:00",
+    "status": "active",
+    "is_demo": true
+  },
+  {
+    "id": "STU-DEMO-0002",
+    "full_name": "Diya Nair",
+    "email": "diya@ps4.edu",
+    "password_hash": "$2b$12$W2tlWs6l1sD.Bl2DY6rxLujC4r4doY3Ifzv2YpCDkJoQzUNbmDzt6",
+    "grade_level": "Grade 8",
+    "assigned_teacher_id": "TCH-0001",
+    "created_at": "2026-12-23T03:07:20.477925+00:00",
+    "status": "active",
+    "is_demo": true
+  },
+  {
+    "id": "STU-DEMO-0003",
+    "full_name": "Rohan Verma",
+    "email": "rohan@ps4.edu",
+    "password_hash": "$2b$12$qselZrsXJQnIkLUImDkCzOeN.swx0qjETDhYVkrhcP3EvSsxE/nDe",
+    "grade_level": "Grade 9",
+    "assigned_teacher_id": "TCH-0001",
+    "created_at": "2026-12-23T03:07:20.477925+00:00",
+    "status": "active",
+    "is_demo": true
+  },
+  {
+    "id": "STU-2026-0004",
+    "full_name": "Bhagavath",
+    "email": "bhagavath@mvgr.com",
+    "password_hash": "$2b$12$eqxpmDHU5G7SLIOKpB7DNOC3cytwlu9dtFPQbQyWGkaTYw5t26f6S",
+    "grade_level": "Grade 7",
+    "assigned_teacher_id": "TCH-0001",
+    "created_at": "2026-12-23T03:11:25.094744+00:00",
+    "status": "active",
+    "is_demo": false
+  }
+]

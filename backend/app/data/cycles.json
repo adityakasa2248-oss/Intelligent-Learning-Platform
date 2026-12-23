@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CYC-STU-DEMO-0001-math",
+    "student_id": "STU-DEMO-0001",
+    "subject_id": "math",
+    "cycle_number": 1,
+    "attempted_question_ids": [
+      "MATH-002",
+      "MATH-011",
+      "MATH-015",
+      "MATH-003",
+      "MATH-001"
+    ],
+    "total_questions_in_subject": 108,
+    "completed_cycles": 0,
+    "updated_at": "2026-12-23T03:07:22.811340+00:00"
+  },
+  {
+    "id": "CYC-STU-DEMO-0001-cs",
+    "student_id": "STU-DEMO-0001",
+    "subject_id": "cs",
+    "cycle_number": 1,
+    "attempted_question_ids": [
+      "CS-001",
+      "CS-002",
+      "CS-003"
+    ],
+    "total_questions_in_subject": 108,
+    "completed_cycles": 0,
+    "updated_at": "2026-12-23T03:07:22.989178+00:00"
+  },
+  {
+    "id": "CYC-STU-DEMO-0002-math",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "math",
+    "cycle_number": 1,
+    "attempted_question_ids": [
+      "MATH-002",
+      "MATH-005",
+      "MATH-013",
+      "MATH-003",
+      "MATH-001"
+    ],
+    "total_questions_in_subject": 108,
+    "completed_cycles": 0,
+    "updated_at": "2026-12-23T03:07:23.365377+00:00"
+  },
+  {
+    "id": "CYC-STU-DEMO-0002-sci",
+    "student_id": "STU-DEMO-0002",
+    "subject_id": "sci",
+    "cycle_number": 1,
+    "attempted_question_ids": [
+      "SCI-001",
+      "SCI-007",
+      "SCI-005"
+    ],
+    "total_questions_in_subject": 108,
+    "completed_cycles": 0,
+    "updated_at": "2026-12-23T03:07:23.656842+00:00"
+  }
+]

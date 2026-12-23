@@ -1,0 +1,22 @@
+[
+  {
+    "id": "TCH-0001",
+    "full_name": "Prof. Ananya Sharma",
+    "email": "teacher@ps4.edu",
+    "password_hash": "$2b$12$sYpnwzIY2ll7ODnPmkBGlORcQz0SDYWM0hg9L3sKgZ6k8AwKua91K",
+    "department": "All Subjects",
+    "created_at": "2026-12-23T03:06:47.475678+00:00",
+    "status": "active",
+    "is_demo": true
+  },
+  {
+    "id": "TCH-0002",
+    "full_name": "Mahesh",
+    "email": "mahesh@mvgr.com",
+    "password_hash": "$2b$12$5K.M9r091TOCLBPy2pEqSOs1hhjMyfWND22L.M8A4egU9tyxGKEOi",
+    "department": "DE",
+    "created_at": "2026-12-23T03:15:23.140153+00:00",
+    "status": "active",
+    "is_demo": false
+  }
+]
